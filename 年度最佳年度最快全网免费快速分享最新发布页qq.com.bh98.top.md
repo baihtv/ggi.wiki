@@ -4,9 +4,11 @@
 
 ##### :heart: :point_right: 【高速地址二】 ：https://qq.com.bhtv17.top
 
-##### :heart: :point_right: 【地址三】 ：https://qq.com.bh905.top
+##### :heart: :point_right: 【高速地址三】 ：https://qq.com.bhtv06.top
 
-##### :heart: :point_right: 【找资源地址四】 ：https://bs210.top
+##### :heart: :point_right: 【地址四】 ：https://qq.com.bh905.top
+
+##### :heart: :point_right: 【找资源地址五】 ：https://bs210.top
 
 ##### :heart: :point_right: 【永久地址】 ：https://qq.com.bh98.top
 
