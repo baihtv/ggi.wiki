@@ -8,11 +8,11 @@
 
 ##### :heart: :point_right: 【地址四】 ：https://qq.com.bh927.top
 
-##### :heart: :point_right: 【找资源地址五】 ：https://bs210.top
+##### :heart: :point_right: 【找资源地址五】 ：https://qq.com.bh997.xyz
 
 ##### :heart: :point_right: 【永久地址】 ：https://qq.com.bh98.top
 
-##### :heart: :point_right: 【友情链接】 👍  https://qq.com.bs210.top 
+##### :heart: :point_right: 【友情链接】 👍  https://qq.com.bh997.xyz 
 
 ##### :heart: :point_right: 【邮箱联系方式】 ：niso000aa@gmail.com
 
